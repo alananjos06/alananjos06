@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="398" viewBox="0 0 1200 398">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#561C24"/><stop offset="1" stop-color="#6D2932"/></linearGradient></defs>
+<rect width="1200" height="398" rx="16" fill="url(#bg)"/>
+<text x="60" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#C7B7A3">LINGUAGENS</text>
+<rect x="330" y="62" width="142" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="401.0" y="87" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">JavaScript</text>
+<rect x="486" y="62" width="142" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="557.0" y="87" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">TypeScript</text>
+<rect x="642" y="62" width="101" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="692.5" y="87" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">Python</text>
+<rect x="757" y="62" width="70" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="792.0" y="87" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">SQL</text>
+<line x1="60" y1="126" x2="1140" y2="126" stroke="#C7B7A3" stroke-opacity="0.15"/>
+<text x="60" y="164" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#C7B7A3">FRONT-END</text>
+<rect x="330" y="140" width="91" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="375.5" y="165" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">React</text>
+<rect x="435" y="140" width="111" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="490.5" y="165" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">Angular</text>
+<rect x="560" y="140" width="91" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="605.5" y="165" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">HTML5</text>
+<rect x="665" y="140" width="80" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="705.0" y="165" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">CSS3</text>
+<line x1="60" y1="204" x2="1140" y2="204" stroke="#C7B7A3" stroke-opacity="0.15"/>
+<text x="60" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#C7B7A3">BACK-END E DADOS</text>
+<rect x="330" y="218" width="111" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="385.5" y="243" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">Node.js</text>
+<rect x="455" y="218" width="111" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="510.5" y="243" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">Express</text>
+<rect x="580" y="218" width="111" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="635.5" y="243" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">FastAPI</text>
+<rect x="705" y="218" width="142" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="776.0" y="243" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">PostgreSQL</text>
+<line x1="60" y1="282" x2="1140" y2="282" stroke="#C7B7A3" stroke-opacity="0.15"/>
+<text x="60" y="320" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#C7B7A3">IA E AUTOMAÇÃO</text>
+<rect x="330" y="296" width="70" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="365.0" y="321" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">n8n</text>
+<rect x="414" y="296" width="294" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="561.0" y="321" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">APIs de IA (Gemini, Groq)</text>
+<rect x="722" y="296" width="70" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="757.0" y="321" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">Git</text>
+<rect x="806" y="296" width="182" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="897.0" y="321" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">GitHub Actions</text>
+<rect x="1002" y="296" width="101" height="38" rx="19" fill="#E8D8C4" fill-opacity="0.08" stroke="#C7B7A3" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="1052.5" y="321" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E8D8C4">Docker</text>
+</svg>
