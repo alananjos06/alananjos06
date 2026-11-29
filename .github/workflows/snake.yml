@@ -15,7 +15,10 @@ jobs:
           github_user_name: alananjos06
           outputs: |
             dist/github-contribution-grid-snake.svg
+            
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            
+            dist/snake-coffee.svg?color_snake=#E8D8C4&color_dots=#2a1a1d,#561C24,#6D2932,#a0525c,#C7B7A3
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
