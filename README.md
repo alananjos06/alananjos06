@@ -1,89 +1,53 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" alt="Alana Anjos — Desenvolvedora Full Stack" width="100%">
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6FD8,100:C86DD7&height=190&section=header&text=ALANA%20ANJOS&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descAlignY=58&descSize=18&descColor=ffffff" width="100%"/>
+<p align="center">
+  <a href="https://linkedin.com/in/alananjos06"><img src="https://img.shields.io/badge/LinkedIn-561C24?style=for-the-badge&logo=linkedin&logoColor=E8D8C4" alt="LinkedIn"></a>
+  <a href="mailto:anjosa840@gmail.com"><img src="https://img.shields.io/badge/E--mail-561C24?style=for-the-badge&logo=gmail&logoColor=E8D8C4" alt="E-mail"></a>
+</p>
 
-**Bem-vinda(o) ao meu mundo <3**
+## Sobre mim
 
-![Frontend](https://img.shields.io/badge/FRONTEND-0D1117?style=for-the-badge&labelColor=0D1117&color=FF6FD8)
-![React](https://img.shields.io/badge/⚛️_REACT_POWERED-0D1117?style=for-the-badge&labelColor=0D1117&color=FF6FD8)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-0D1117?style=for-the-badge&labelColor=0D1117&color=FF6FD8)
-![UI](https://img.shields.io/badge/UI%2FUX-0D1117?style=for-the-badge&labelColor=0D1117&color=FF6FD8)
+Estudante de **Sistemas de Informação** na Universidade Veiga de Almeida (conclusão em 2030).
 
-</div>
+- **Head de Front-End** no [inHub](https://github.com/Papo-de-Dev-RJ/inHub-frontend), o primeiro projeto colaborativo da comunidade Papo de Dev RJ. Lidero o time de front-end e reviso os pull requests da equipe.
+- Construo **aplicações web full stack** (React, Node.js, PostgreSQL) e **automações com IA** (Python, FastAPI, n8n).
+- **3º lugar** no Hackathon SouJunior 2026, entre 28 times.
 
----
+## Tecnologias
 
-### `> Sobre`
+**Linguagens**<br>
+<img src="https://img.shields.io/badge/JavaScript-6D2932?style=flat-square&logo=javascript&logoColor=E8D8C4">
+<img src="https://img.shields.io/badge/TypeScript-6D2932?style=flat-square&logo=typescript&logoColor=E8D8C4">
+<img src="https://img.shields.io/badge/Python-6D2932?style=flat-square&logo=python&logoColor=E8D8C4">
+<img src="https://img.shields.io/badge/SQL-6D2932?style=flat-square&logo=postgresql&logoColor=E8D8C4">
 
-Desenvolvedora full stack apaixonada por código criativo e interfaces encantadoras.
+**Front-end**<br>
+<img src="https://img.shields.io/badge/React-561C24?style=flat-square&logo=react&logoColor=E8D8C4">
+<img src="https://img.shields.io/badge/Angular-561C24?style=flat-square&logo=angular&logoColor=E8D8C4">
+<img src="https://img.shields.io/badge/HTML5-561C24?style=flat-square&logo=html5&logoColor=E8D8C4">
+<img src="https://img.shields.io/badge/CSS3-561C24?style=flat-square&logo=css&logoColor=E8D8C4">
 
-Atualmente focada em **React** e **TypeScript**. Trabalho na construção de sistemas interativos e projetos pessoais.
+**Back-end e banco de dados**<br>
+<img src="https://img.shields.io/badge/Node.js-6D2932?style=flat-square&logo=nodedotjs&logoColor=E8D8C4">
+<img src="https://img.shields.io/badge/Express-6D2932?style=flat-square&logo=express&logoColor=E8D8C4">
+<img src="https://img.shields.io/badge/FastAPI-6D2932?style=flat-square&logo=fastapi&logoColor=E8D8C4">
+<img src="https://img.shields.io/badge/PostgreSQL-6D2932?style=flat-square&logo=postgresql&logoColor=E8D8C4">
 
-**Foco:** interfaces • sistemas interativos • código limpo
+**IA, automação e ferramentas**<br>
+<img src="https://img.shields.io/badge/n8n-561C24?style=flat-square&logo=n8n&logoColor=E8D8C4">
+<img src="https://img.shields.io/badge/APIs_de_IA-561C24?style=flat-square&logo=googlegemini&logoColor=E8D8C4">
+<img src="https://img.shields.io/badge/Git-561C24?style=flat-square&logo=git&logoColor=E8D8C4">
+<img src="https://img.shields.io/badge/GitHub_Actions-561C24?style=flat-square&logo=githubactions&logoColor=E8D8C4">
+<img src="https://img.shields.io/badge/Docker-561C24?style=flat-square&logo=docker&logoColor=E8D8C4">
 
-De Rio de Janeiro, RJ — Brasil
+## Projetos em destaque
 
----
-
-### `> Tech-stack`
-
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=FF6FD8)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=FF6FD8)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=FF6FD8)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=FF6FD8)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=FF6FD8)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=FF6FD8)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=FF6FD8)
-
-</div>
-
----
-
-### `> Projetos`
-
-| Projeto | Status | Descrição | |
-|---|---|---|---|
-| **GitAudit-AI** | ✅ Concluído | Ferramenta com IA que cruza currículos em PDF com commits do GitHub, feita em Python + Groq. | [Ver projeto](https://github.com/alananjos06/GitAudit-AI) |
-| **educador-financeiro-inteligente** | ✅ Concluído | Sistema financeiro Full Stack (API Node.js, PostgreSQL, React) com gestão de regras de negócio | [Ver projeto](https://front-end-eight-olive.vercel.app) |
-| **meu-portfolio** | ⚙️ A ajustar | Portfólio pessoal em TypeScript. | [Ver projeto](https://github.com/alananjos06/meu-portfolio) |
-| **site-empresarial** | ✅ Concluído | Website empresarial para um restaurante. | [Ver projeto](https://github.com/alananjos06/site-empresarial) |
-| **geo-explorer** | ✅ Concluído | Projeto de exploração geográfica em JavaScript. | [Ver projeto](https://github.com/alananjos06/geo-explorer) |
-
----
-
-### `> Objetivos`
-
-```bash
-$ cat objectives.txt
-
-[01] ████████████████████  Criar portfólio próprio        [CONCLUÍDO]
-[02] ████████████████████  Construir API REST c/ auth     [CONCLUÍDO]
-[03] ████████████████████  Deploy do FinFreela            [CONCLUÍDO]
-
-STATUS: MISSION_IN_PROGRESS
-```
-
----
-
-<div align="center">
-
-CODE • BUILD • CREATE • REPEAT
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alananjos06/alananjos06/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alananjos06/alananjos06/output/github-contribution-grid-snake.svg" />
-  <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/alananjos06/alananjos06/output/github-contribution-grid-snake.svg" />
-</picture>
-
-*ALANA // ONLINE*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=FF6FD8)](https://linkedin.com/in/alana-anjos-aga222/)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FF6FD8)](https://github.com/alananjos06)
-
-<img src="https://komarev.com/ghpvc/?username=alananjos06&color=FF6FD8&style=flat-square&label=PERFIL+VISUALIZADO" />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C86DD7,100:FF6FD8&height=80&section=footer" width="100%"/>
-
-</div>
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [**Classificador de Mensagens com IA**](https://github.com/alananjos06/kodie-classificador-ia) | Automação que recebe mensagens de clientes, usa IA para classificar e encaminha cada uma ao setor certo, com revisão humana quando a IA tem dúvida. | Python, FastAPI, n8n, Gemini, Docker, pytest |
+| [**FinFreela**](https://github.com/alananjos06/educador-financeiro-inteligente) | Aplicação full stack de gestão financeira para freelancers, com login, filtro mensal, gráficos e exportação para CSV. | React, Node.js, Express, PostgreSQL, JWT, Jest |
+| [**GitAudit AI**](https://github.com/alananjos06/GitAudit-AI) | Agente de IA que compara um currículo em PDF com o histórico real de commits do candidato no GitHub e gera uma nota de compatibilidade. | Python, LLM (Groq), API do GitHub |
+| [**inHub**](https://github.com/Papo-de-Dev-RJ/inHub-frontend) | Plataforma da comunidade Papo de Dev RJ. Lidero a migração do front-end para React e TypeScript. | React, TypeScript |
+| [**SouJunior Apoia-se**](https://github.com/Girls-In-Cortex/soujunior-apoiase-landingpage) | Landing page de doação para uma ONG, feita em equipe de 9 pessoas. 3º lugar no Hackathon SouJunior. | HTML, CSS, JavaScript, API REST |
