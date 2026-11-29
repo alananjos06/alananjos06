@@ -34,3 +34,7 @@ Estudante de **Sistemas de Informação** na Universidade Veiga de Almeida (conc
 | [**GitAudit AI**](https://github.com/alananjos06/GitAudit-AI) | Agente de IA que compara um currículo em PDF com os repositórios e PRs públicos do candidato e gera um relatório com evidências e nota. | Python, LLM (Groq), API do GitHub |
 | [**SouJunior Apoia-se**](https://github.com/Girls-In-Cortex/soujunior-apoiase-landingpage) | Landing page de doação para uma ONG, feita em equipe de 9 pessoas. 3º lugar no Hackathon SouJunior. | HTML, CSS, JavaScript, API REST |
 | **inHub** *(privado)* | Plataforma da comunidade Papo de Dev RJ. Lidero a migração do front-end para React e TypeScript. | React, TypeScript |
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/alananjos06/alananjos06/output/snake-coffee.svg" alt="Cobrinha comendo o gráfico de contribuições" width="100%">
+</p>
