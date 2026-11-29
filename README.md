@@ -15,6 +15,10 @@ Estudante de **Sistemas de Informação** na Universidade Veiga de Almeida (conc
 - Construo **aplicações web full stack** (React, Node.js, PostgreSQL) e **automações com IA** (Python, FastAPI, n8n).
 - **3º lugar** no Hackathon SouJunior 2026, entre 28 times.
 
+## Open source
+
+- **Cal.com** — [PR #29707](https://github.com/calcom/cal.diy/pull/29707) aceito: documentação de como resolver problemas de configuração do Prisma no Windows/PowerShell.
+
 ## Tecnologias
 
 <p align="center">
