@@ -17,30 +17,9 @@ Estudante de **Sistemas de Informação** na Universidade Veiga de Almeida (conc
 
 ## Tecnologias
 
-**Linguagens**<br>
-<img src="https://img.shields.io/badge/JavaScript-6D2932?style=flat-square&logo=javascript&logoColor=E8D8C4">
-<img src="https://img.shields.io/badge/TypeScript-6D2932?style=flat-square&logo=typescript&logoColor=E8D8C4">
-<img src="https://img.shields.io/badge/Python-6D2932?style=flat-square&logo=python&logoColor=E8D8C4">
-<img src="https://img.shields.io/badge/SQL-6D2932?style=flat-square&logo=postgresql&logoColor=E8D8C4">
-
-**Front-end**<br>
-<img src="https://img.shields.io/badge/React-561C24?style=flat-square&logo=react&logoColor=E8D8C4">
-<img src="https://img.shields.io/badge/Angular-561C24?style=flat-square&logo=angular&logoColor=E8D8C4">
-<img src="https://img.shields.io/badge/HTML5-561C24?style=flat-square&logo=html5&logoColor=E8D8C4">
-<img src="https://img.shields.io/badge/CSS3-561C24?style=flat-square&logo=css&logoColor=E8D8C4">
-
-**Back-end e banco de dados**<br>
-<img src="https://img.shields.io/badge/Node.js-6D2932?style=flat-square&logo=nodedotjs&logoColor=E8D8C4">
-<img src="https://img.shields.io/badge/Express-6D2932?style=flat-square&logo=express&logoColor=E8D8C4">
-<img src="https://img.shields.io/badge/FastAPI-6D2932?style=flat-square&logo=fastapi&logoColor=E8D8C4">
-<img src="https://img.shields.io/badge/PostgreSQL-6D2932?style=flat-square&logo=postgresql&logoColor=E8D8C4">
-
-**IA, automação e ferramentas**<br>
-<img src="https://img.shields.io/badge/n8n-561C24?style=flat-square&logo=n8n&logoColor=E8D8C4">
-<img src="https://img.shields.io/badge/APIs_de_IA-561C24?style=flat-square&logo=googlegemini&logoColor=E8D8C4">
-<img src="https://img.shields.io/badge/Git-561C24?style=flat-square&logo=git&logoColor=E8D8C4">
-<img src="https://img.shields.io/badge/GitHub_Actions-561C24?style=flat-square&logo=githubactions&logoColor=E8D8C4">
-<img src="https://img.shields.io/badge/Docker-561C24?style=flat-square&logo=docker&logoColor=E8D8C4">
+<p align="center">
+  <img src="assets/tech.svg" alt="Tecnologias: JavaScript, TypeScript, Python, SQL, React, Angular, Node.js, Express, FastAPI, PostgreSQL, n8n, APIs de IA, Git, GitHub Actions, Docker" width="100%">
+</p>
 
 ## Projetos em destaque
 
