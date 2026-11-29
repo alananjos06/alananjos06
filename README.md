@@ -31,6 +31,6 @@ Estudante de **Sistemas de Informação** na Universidade Veiga de Almeida (conc
 |---|---|---|
 | [**Classificador de Mensagens com IA**](https://github.com/alananjos06/kodie-classificador-ia) | Automação que recebe mensagens de clientes, usa IA para classificar e encaminha cada uma ao setor certo, com revisão humana quando a IA tem dúvida. | Python, FastAPI, n8n, Gemini, Docker, pytest |
 | [**FinFreela**](https://github.com/alananjos06/educador-financeiro-inteligente) | Aplicação full stack de gestão financeira para freelancers, com login, filtro mensal, gráficos e exportação para CSV. | React, Node.js, Express, PostgreSQL, JWT, Jest |
-| [**GitAudit AI**](https://github.com/alananjos06/GitAudit-AI) | Agente de IA que compara um currículo em PDF com o histórico real de commits do candidato no GitHub e gera uma nota de compatibilidade. | Python, LLM (Groq), API do GitHub |
+| [**GitAudit AI**](https://github.com/alananjos06/GitAudit-AI) | Agente de IA que compara um currículo em PDF com os repositórios e PRs públicos do candidato e gera um relatório com evidências e nota. | Python, LLM (Groq), API do GitHub |
 | [**SouJunior Apoia-se**](https://github.com/Girls-In-Cortex/soujunior-apoiase-landingpage) | Landing page de doação para uma ONG, feita em equipe de 9 pessoas. 3º lugar no Hackathon SouJunior. | HTML, CSS, JavaScript, API REST |
 | **inHub** *(privado)* | Plataforma da comunidade Papo de Dev RJ. Lidero a migração do front-end para React e TypeScript. | React, TypeScript |
